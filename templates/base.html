@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}AaravOS 11{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">AaravOS<span>11</span></a>
+
+    <nav id="navigation">
+        <a href="/">Home</a>
+        <a href="/features">Features</a>
+        <a href="/download">Download</a>
+        <a href="/install">Installation</a>
+        <a href="/about">About</a>
+    </nav>
+
+    <a href="/download" class="nav-button">Get AaravOS</a>
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+</header>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <h2>AaravOS 11</h2>
+    <p>Designed for a new generation.</p>
+    <p>© 2026 AaravOS Project</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
